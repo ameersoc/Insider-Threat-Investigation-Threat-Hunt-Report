@@ -30,7 +30,7 @@ A full investigation timeline and evidence details are included below.
 # Investigation Scope & Objectives
 # Objectives
 
-  - Determine whether John Doe accessed, copied, or attempted to exfiltrate internal employee data.
+  - Determine whether Ameer accessed, copied, or attempted to exfiltrate internal employee data.
 
   - Identify any unauthorized devices or tools used during the activity.
 
