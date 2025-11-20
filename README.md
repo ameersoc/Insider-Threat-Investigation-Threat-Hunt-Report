@@ -7,7 +7,7 @@
 
 # Executive Summary
 
-A threat hunt was initiated after management expressed concerns about potential malicious intent from an employee, John Doe, following behavioural issues and being placed on a Performance Improvement Plan (PIP).
+A threat hunt was initiated after management expressed concerns about potential malicious intent from an employee, Ameer, following behavioural issues and being placed on a Performance Improvement Plan (PIP).
 
 Using Microsoft Defender for Endpoint (MDE), a full investigation was performed on his assigned corporate device (windows-target-1). The hunt confirmed that John Doe engaged in unauthorized access and exfiltration of internal employee datasets, including:
 
